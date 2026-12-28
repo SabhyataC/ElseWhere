@@ -50,7 +50,7 @@ Someone has dropped an earring near a chair and is hunting for it in a 2 × 2 m 
 Each one can be checked in Lens Studio's Interactive Preview.
 1. Pinching the floor once shows a 2 × 2 m grid with 400 cells and the virtual chair in its far half, slightly right of centre. Searching starts automatically, and later floor pinches do not move the grid.
 2. Walking or moving around the chair and looking away and back leaves the grid and controls anchored to the same room positions.
-3. After inspecting only part of the grid, pinching **Check my search** shades searched areas, clearly highlights missed patches, and shows estimated coverage percentage, covered area in m², and remaining area in m².
+3. After inspecting only part of the grid, pinching **Check my search** tints searched areas with a light colour, clearly highlights missed patches, and shows estimated coverage percentage, covered area in m², and remaining area in m².
 4. Investigating a highlighted patch makes that patch shaded during a later check, increases estimated coverage, decreases remaining area, and does not double-count cells already covered.
 5. Pinching **Found it** ends the search and displays a success message. Pinching **Reset** asks for confirmation, clears the grid and coverage data, and returns to initial placement.
 
@@ -96,4 +96,4 @@ This part is for you, after CLAD finishes.
    - Things show when needed and get out of the way.
 5. **Label what you know.** Write "logic proven" next to anything the tests and preview show working, and "feel unproven" next to anything only real glasses could tell you (comfort over time, real hand tracking, real recognition).
 6. **Fix with design notes, not code.** Tell your agent what to change in design terms, for example: "Move the step card 15 cm lower and next to the pan. Make the Next button twice as big. Re-run the tests." If a fix takes under a minute, like nudging a panel, do it yourself in the scene.
-7. **Submit.** Record a video under 3 minutes of your Lens in the preview, public on YouTube. Make your repo public with your Lens Studio project and this `devpost/` folder. Details are on the hackathon site: https://learn-specs.devpost.com/resources
+7. **Submit.** Record a video under 2 minutes of your Lens in the preview, public on YouTube. Make your repo public with your Lens Studio project and this `devpost/` folder. Details are on the hackathon site: https://learn-specs.devpost.com/resources
